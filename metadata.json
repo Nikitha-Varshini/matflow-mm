@@ -1,0 +1,6 @@
+{
+  "name": "MatFlow MM",
+  "description": "Smart Inventory and Procurement Management System inspired by SAP Materials Management (SAP MM), built with React, Express, SQL, Recharts, and Python analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
